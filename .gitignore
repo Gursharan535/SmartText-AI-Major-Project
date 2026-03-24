@@ -1,0 +1,17 @@
+# Python / Venv
+backend/venv/
+backend/chroma_data/
+backend/__pycache__/
+backend/.env
+*.pyc
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Databases / Logs
+backend/database.db
+backend/uploads/
+*.log
+.DS_Store

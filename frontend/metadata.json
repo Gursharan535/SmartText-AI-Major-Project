@@ -1,0 +1,6 @@
+
+{
+  "name": "SmartText-AI",
+  "description": "An AI-powered study assistant that extracts text from PDFs/images and generates summaries, notes, and multilevel questions.",
+  "requestFramePermissions": []
+}
